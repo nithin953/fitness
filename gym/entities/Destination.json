@@ -1,0 +1,90 @@
+{
+  "name": "Destination",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Destination name"
+    },
+    "country": {
+      "type": "string",
+      "description": "Country"
+    },
+    "description": {
+      "type": "string",
+      "description": "Destination description"
+    },
+    "hero_image": {
+      "type": "string",
+      "description": "Main hero image URL"
+    },
+    "budget_min": {
+      "type": "number",
+      "description": "Minimum daily budget in local currency"
+    },
+    "budget_max": {
+      "type": "number",
+      "description": "Maximum daily budget in local currency"
+    },
+    "best_time": {
+      "type": "string",
+      "description": "Best time to visit"
+    },
+    "top_attractions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "price": {
+            "type": "string"
+          },
+          "image": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "hotels": {
+      "type": "array",
+      "description": "Accommodation options",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "price_range": {
+            "type": "string"
+          },
+          "rating": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "restaurants": {
+      "type": "array",
+      "description": "Dining options",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "cuisine_type": {
+            "type": "string"
+          },
+          "price_range": {
+            "type": "string"
+          }
+        }
+ 

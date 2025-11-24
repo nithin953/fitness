@@ -1,0 +1,22 @@
+{
+  "name": "SavedDestination",
+  "type": "object",
+  "properties": {
+    "destination_id": {
+      "type": "string",
+      "description": "Reference to Destination"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Personal travel notes"
+    },
+    "planned_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Planned travel date"
+    }
+  },
+  "required": [
+    "destination_id"
+  ]
+}
